@@ -12,6 +12,7 @@ Each rendering strategy optimizes two of these well, but compromises the third.
 The key is to choose the **right strategy for the right page**.
 
 ---
+---
 
 ## 1. Static Rendering (SSG)
 
